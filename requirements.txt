@@ -1,0 +1,6 @@
+neo4j==5.13.0
+langchain-neo4j==0.1.1
+langchain-google-genai==1.0.1
+langchain-core==0.1.30
+networkx==3.2
+python-dotenv==1.0.0
